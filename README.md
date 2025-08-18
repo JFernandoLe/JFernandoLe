@@ -1,21 +1,21 @@
-# 👋 ¡Hola! Soy Juan Fernando Leon Medellin  
+# 👋 Hi! I'm Juan Fernando Leon Medellin  
 
 <p align="center">
-  <img src="assets/banner.png" alt="Banner de Juan Fernando Medellín" />
+  <img src="assets/banner.png" alt="Banner of Juan Fernando Medellín" />
 </p>
 
 ---
 
-## 🚀 Sobre mí  
-✨ Busco crecer como desarrollador full-stack y explorar el mundo de la realidad virtual para crear experiencias inmersivas.  
-📚 Actualmente aprendiendo desarrollo multiplataforma, buenas prácticas de software y diseño de experiencias digitales.  
-🎯 Mi objetivo: combinar creatividad y tecnología para construir proyectos innovadores.  
+## 🚀 About Me  
+✨ Aspiring to grow as a full-stack developer and explore the world of virtual reality to create immersive experiences.  
+📚 Currently learning cross-platform development, software best practices, and digital experience design.  
+🎯 My goal: combine creativity and technology to build innovative projects.  
 
 ---
 
-## 🛠️ Tecnologías y herramientas  
+## 🛠️ Technologies & Tools  
 <br>
- <p align="center">🌐 Desarrollo Web</p>
+ <p align="center">🌐 Web Development</p>
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />&nbsp;
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />&nbsp;
@@ -30,7 +30,7 @@
   <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
 </p>
 <br>
-<p align="center">📱 Desarrollo Móvil</p>
+<p align="center">📱 Mobile Development</p>
 <p align="center">
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />&nbsp;
   <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />&nbsp;
@@ -42,14 +42,14 @@
   <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA" />
 </p>
 <br>
- <p align="center">🎮 Videojuegos y Realidad Virtual</p>
+ <p align="center">🎮 Game Development & Virtual Reality</p>
 <p align="center">
   <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />&nbsp;
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />&nbsp;
   <img src="https://img.shields.io/badge/Meta%20Quest%20Developer%20Hub-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Quest" />
 </p>
 <br>
- <p align="center">🔤 Lenguajes de Programación</p>
+ <p align="center">🔤 Programming Languages</p>
 <p align="center">
   <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />&nbsp;
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />&nbsp;
@@ -60,7 +60,7 @@
   <img src="https://img.shields.io/badge/MATLAB-FF8000?style=for-the-badge&logoColor=white" alt="MATLAB" />
 </p>
 <br>
- <p align="center">🖥️ IDEs y Herramientas</p>
+ <p align="center">🖥️ IDEs & Tools</p>
 <p align="center">
   <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" alt="IntelliJ IDEA" />&nbsp;
   <img src="https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white" alt="NetBeans" />&nbsp;
@@ -72,7 +72,7 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 <br>
- <p align="center">🎨 Diseño y Creatividad</p>
+ <p align="center">🎨 Design & Creativity</p>
 <p align="center">
   <img src="https://img.shields.io/badge/Adobe-FF0000?style=for-the-badge&logo=adobe&logoColor=white" alt="Adobe" />&nbsp;
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />&nbsp;
@@ -82,39 +82,36 @@
   <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=ffffff" alt="Blender" />
 </p>
 <br>
- <p align="center">⚙️ Sistemas Operativos</p>
+ <p align="center">⚙️ Operating Systems</p>
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />&nbsp;
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />&nbsp;
   <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />
 </p>
 
+---
 
+## 📊 GitHub Stats  
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JFernandoLe&show_icons=true&theme=tokyonight)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JFernandoLe&layout=compact&theme=tokyonight)  
 
 ---
 
-## 📊 Estadísticas de GitHub  
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=JFernandoLe&show_icons=true&theme=tokyonight)  
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=JFernandoLe&layout=compact&theme=tokyonight)  
-
----
-
-## 📫 Conéctemos  
+## 📫 Connect with Me  
 
 <p align="center">
   <a href="https://github.com/JFernandoLe">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>&nbsp;
-  <a href="https://linkedin.com">
+  <a href="www.linkedin.com/in/juan-fernando-leon-medellin-a49587259">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>&nbsp;
-  <a href="mailto:tuemail@example.com">
+  <a href="mailto:leonmedellinjuanfernando@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
 ---
 
-✨ _“La mejor forma de predecir el futuro es crearlo.”_  
-
+✨ _“If you do the small things well, you will create wonders with the big things.”_  
