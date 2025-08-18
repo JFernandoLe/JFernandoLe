@@ -1,4 +1,4 @@
-# 👋 Hi! I'm Juan Fernando Leon Medellin  
+# 👋 WELCOME TO MY GITHUB PROFILE!
 
 <p align="center">
   <img src="/banner.png" alt="Banner of Juan Fernando Medellín" />
