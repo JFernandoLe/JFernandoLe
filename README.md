@@ -1,7 +1,7 @@
 # 👋 Hi! I'm Juan Fernando Leon Medellin  
 
 <p align="center">
-  <img src="assets/banner.png" alt="Banner of Juan Fernando Medellín" />
+  <img src="/banner.png" alt="Banner of Juan Fernando Medellín" />
 </p>
 
 ---
